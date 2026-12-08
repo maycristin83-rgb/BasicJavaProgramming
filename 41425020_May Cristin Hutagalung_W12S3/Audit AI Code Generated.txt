@@ -1,0 +1,56 @@
+
+Nim	: 41425020
+Nama	: May Cristin Hutagalung
+Prodi	: DIV-Teknologi Rekayasa Perangkat Lunak
+
+
+
+5 Langkah Audit AI Code Generated 
+1. Identifikasi Kode AI (Identification)
+
+Penjelasan: Menentukan bagian kode mana yang dihasilkan oleh AI. Pada tugas ini, kode yang dibuat dengan bantuan AI adalah:
+
+ToysRentException.java (Custom Exception Handling).
+
+FileHandler.java (I/O Stream untuk simpan/baca file .txt).
+
+ProsesPengiriman.java (Multithreading dengan Runnable dan Thread).
+
+Method @Test pada ToysRentTest.java (JUnit 5).
+
+2. Analisis Logika & Kesesuaian Requirement (Analysis)
+
+Penjelasan: Memastikan kode AI tidak melenceng dari kebutuhan aplikasi ToysRent.
+
+Contoh: Apakah FileHandler menyimpan data dengan format yang benar (ID;Nama;Kondisi;Harga)? Ya.
+
+Contoh: Apakah ProsesPengiriman mensimulasikan waktu tunggu (delay) agar terlihat seperti pengiriman sungguhan? Ya, menggunakan Thread.sleep(1000).
+
+3. Uji Coba & JUnit Testing (Testing)
+
+Penjelasan: Menjalankan kode yang dihasilkan AI untuk memastikan tidak ada error (merah di NetBeans).
+
+Dilakukan pengujian otomatis menggunakan JUnit 5 di file ToysRentTest.java untuk memastikan ToysRentException benar-benar dilempar saat terjadi kesalahan.
+
+Hasil: Test berjalan dengan status Passed (Hijau), dan program utama berstatus Build Successful.
+
+4. Validasi Keamanan & Efisiensi (Validation)
+
+Penjelasan: Memeriksa apakah kode AI aman dan efisien.
+
+Keamanan: Menggunakan try-with-resources pada FileHandler.java (try (BufferedWriter writer = ...)) untuk memastikan file selalu ditutup (mencegah memory leak) meskipun terjadi error.
+
+Keamanan: Custom Exception (ToysRentException) membuat pesan error lebih terstruktur dan tidak membocorkan stack trace mentah ke pengguna.
+
+Efisiensi: Penggunaan Multithreading membuat proses pengiriman dapat berjalan di background tanpa membuat aplikasi freeze.
+
+5. Refactoring & Modifikasi (Refactoring)
+
+Penjelasan: Menyesuaikan kode dari AI agar sesuai dengan style penulisan dan struktur project milik sendiri.
+
+Mengubah nama variabel agar lebih mudah dipahami (misal: b menjadi b1, b2).
+
+Menambahkan komentar pada setiap baris kode (sesuai syarat tugas halaman 6).
+
+Menyesuaikan method getter di Barang.java (getNama(), getKondisi(), getHargaSewa()) agar cocok dengan struktur class yang sudah ada sejak Sesi 2.
+

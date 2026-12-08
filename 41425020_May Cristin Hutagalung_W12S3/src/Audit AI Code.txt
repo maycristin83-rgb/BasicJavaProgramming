@@ -1,0 +1,23 @@
+Nim	: 41425020
+Nama	: May Cristin Hutagalung
+Prodi	: DIV-Teknologi Rekayasa Perangkat Lunak
+
+
+Dokumentasi 5 Langkah Audit AI Code Generated
+
+Dokumentasi ini merupakan langkah audit yang diterapkan pada kode ToysRent. Modul meminta penambahan 5 langkah audit, tetapi tidak merinci nama atau prosedur baku dari kelima langkah tersebut. Karena itu, langkah berikut digunakan sebagai prosedur audit implementasi.
+
+1. Memeriksa kesesuaian kebutuhan
+Membandingkan class dan fitur program dengan kebutuhan pada modul: pengguna, kategori, item, barang, level, tarif, pemesanan, detail pemesanan, pengiriman, pengembalian, chat, dan review.
+
+2. Memeriksa penerapan konsep OOP
+Memastikan atribut dienkapsulasi, User menjadi abstract class, `Member` dan Admin mewarisi User, serta method getPeran() menunjukkan polymorphism. Interface `DapatDireview` digunakan sebagai kontrak kemampuan menerima review.
+
+3. Memeriksa logika dan relasi data
+Memeriksa bahwa satu item memiliki satu kategori, kategori dapat memiliki subkategori, satu pemesanan memiliki banyak detail, serta satu pemesanan dapat memiliki beberapa batch pengiriman dan pengembalian.
+
+4. Melakukan kompilasi dan pengujian
+Menguji kompilasi seluruh file Java dan menjalankan `Main.java`. Memeriksa hasil simulasi seperti ID otomatis, tarif berdasarkan level, tanggal kembali, total sewa, ongkos, status, chat, dan review.
+
+5. Meninjau, memperbaiki, dan mendokumentasikan
+Memperbaiki kesalahan yang ditemukan, memberi komentar pada bagian kode penting, dan mencatat keterbatasan implementasi. Contoh nilai minimum poin dan aturan poin dalam simulasi merupakan asumsi implementasi karena modul menyerahkan nilainya kepada programmer/manajemen.
